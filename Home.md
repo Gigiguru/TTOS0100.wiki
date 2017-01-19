@@ -1,2 +1,2 @@
 Welcome to the TTOS0100 wiki!
-[](vaatimusmaarittely)
+[linkki](vaatimusmaarittely)
