@@ -32,7 +32,7 @@ Tämä on harjoitustyön etusivu
 
 * K3237
 * Versionumero 1.0.0
-* [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
+* [Linkki vaatimusmäärittelyyn](https://github.com/Gigiguru/TTOS0100/wiki/vaatimusmaarittely)
 
 
 
