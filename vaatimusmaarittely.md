@@ -80,7 +80,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 | Profiili | kuka |
 |:-:|:-:|
-| REQ00x | Vaatimus? | 
+| ![Profiili1](profiili1) | Vaatimus? | 
 | REQ00x | Vaatimus? |
 | REQ00x | Vaatimus? | 
 ## Asiakaspolku (Customer Journey)
