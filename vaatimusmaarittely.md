@@ -78,7 +78,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ![sidosryhmä](https://i.imgur.com/cdGK9xH.png)
 
-| Id | Profiili |
+| Profiili | kuka |
 |:-:|:-:|
 | REQ00x | Vaatimus? | 
 | REQ00x | Vaatimus? |
