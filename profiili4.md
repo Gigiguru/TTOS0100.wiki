@@ -2,7 +2,7 @@
 
 Keksi näitä lisää!
 
-![](https://openclipart.org/image/300px/svg_to_png/22412/nicubunu-Emoticons-Question-face.png&disposition=attachment)
+![](http://pad3.whstatic.com/images/thumb/9/91/Draw-Adolf-Hitler-Step-8.jpg/728px-Draw-Adolf-Hitler-Step-8.jpg)
 
   * Mr Who
   * Who on 28 vuotias tradenomi. 
