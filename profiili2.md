@@ -2,7 +2,7 @@
 
 Keksi näitä lisää!
 
-![](https://openclipart.org/image/300px/svg_to_png/22412/nicubunu-Emoticons-Question-face.png&disposition=attachment)
+![](https://cdn-images-1.medium.com/max/800/0*9BYGa20RkF4rTpJU.png)
 
   * Mr Who
   * Who on 28 vuotias tradenomi. 
