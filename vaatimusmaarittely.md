@@ -80,10 +80,10 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 | Profiili | kuka |
 |:-:|:-:|
-| [Profiili1](profiili1) | Hessu | 
-| [Profiili2](profiili2) | Teemo | 
-| [Profiili3](profiili3) | Obbe | 
-| [Profiili4](profiili4) | Tarkastaja | 
+| [Hessu](profiili1) | Opiskelija | 
+| [Teemo](profiili2) | Opiskelija | 
+| [Obbe](profiili3) | Opettaja | 
+| [Takku](profiili4) | Tarkastaja | 
 ## Asiakaspolku (Customer Journey)
 
 Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
