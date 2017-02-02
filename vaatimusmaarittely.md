@@ -81,8 +81,9 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 | Profiili | kuka |
 |:-:|:-:|
 | [Profiili1](profiili1) | Vaatimus? | 
-| REQ00x | Vaatimus? |
-| REQ00x | Vaatimus? | 
+| [Profiili2](profiili2) | Vaatimus? | 
+| [Profiili3](profiili3) | Vaatimus? | 
+| [Profiili4](profiili4) | Vaatimus? | 
 ## Asiakaspolku (Customer Journey)
 
 Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
