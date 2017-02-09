@@ -89,7 +89,6 @@ hän itse pystyy seruaamaan arviointiaan
 |:-:|:-:|:-:|:-:|
 | REQ00x | Helppokäyttöinen | Suorituskyky | Kuka vastaa | 
 | REQ00x | Yksinkertaisuus | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
 
 ### Luotettavuus?
 
@@ -97,8 +96,7 @@ hän itse pystyy seruaamaan arviointiaan
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
 | REQ00x | Salattu yhteys | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
+
 
 
 ### Tietoturva?
