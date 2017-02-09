@@ -80,69 +80,41 @@ hän itse pystyy seruaamaan arviointiaan
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
-|Ei toiminnallisuudet |
-|:-:|
-|Palaute laatikko|
-|Moderninen käyttöliittymä|
-|Tietoturva|
-|Sivuston helppokäyttöisyys|
-
 
 
 
 ### Suorituskyky? (Performance)
 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
-
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| REQ00x | Helppokäyttöinen | Suorituskyky | Kuka vastaa | 
+| REQ00x | Yksinkertaisuus | Suorituskyky | Kuka vastaa | 
 | REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
 
 ### Luotettavuus?
 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
+| REQ00x | Salattu yhteys | Luotettavuus | Kuka vastaa | 
 | REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
 | REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
 
 
 ### Tietoturva?
 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
-
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
+| REQ00x | Web salaus | Tietoturva | Kuka vastaa | 
+
 
 ### Käytettävyys
 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| REQ00x | Helppokäyttöinen | Käytettävyys | Kuka vastaa | 
+| REQ00x | Kaikki tarvittavat pääsivulla | Käytettävyys | Kuka vastaa | 
 
 
 ## Palvelu MockUp-prototyyppi
