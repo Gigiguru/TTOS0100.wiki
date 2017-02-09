@@ -127,13 +127,19 @@ hän itse pystyy seruaamaan arviointiaan
 | REQ002 | Oma tieto mistä asiakas voi seurata statustaan | Web | Palvelun tuottaja  | 
 | REQ005 | Toimivuus älypuhelimeille | Web | Palvelun tuottaja  | 
 | REQ003 | Yhteyden pito tarkastajille/opettajille | Kommunikointi | Palvelun tuottaja  | 
+| REQ003 | Chat/forum | Kommunikointi | Palvelun tuottaja  | 
 | REQ004 | palvelu osaa lähettää asiakkaalle tieto jokaisesta statuksen muutoksesta | Kommunikointi | Palvelun tuottaja  | 
 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
-Asiakas pääsee käsiksi vain omiin tietoihin
-Palaute laatikko
+|Ei toiminnallisuudet |
+|:-:|
+|Palaute laatikko|
+|Moderninen käyttöliittymä|
+|Tietoturva|
+|Sivuston helppokäyttöisyys|
+
 
 
 
