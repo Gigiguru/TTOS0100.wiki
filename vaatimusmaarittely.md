@@ -122,7 +122,7 @@ qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non
 incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
 quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
 
-![Mockup](https://www.fluidui.com/editor/live/preview/p_aO9fZuLlNUewJQB6A4U6Tf3e1VdTV53o.1489595674029)
+[Mockup](https://www.fluidui.com/editor/live/preview/p_aO9fZuLlNUewJQB6A4U6Tf3e1VdTV53o.1489595674029)
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
