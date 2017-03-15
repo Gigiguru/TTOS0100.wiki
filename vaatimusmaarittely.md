@@ -117,12 +117,8 @@ hän itse pystyy seruaamaan arviointiaan
 
 ## Palvelu MockUp-prototyyppi
 
-
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
-
-[Mockup](https://www.fluidui.com/editor/live/preview/p_aO9fZuLlNUewJQB6A4U6Tf3e1VdTV53o.1489595674029)
+![Mockup](http://imgur.com/a/gM0IL)
+[Mockup](https://www.fluidui.com/editor/live/preview/p_aO9fZuLlNUewJQB6A4U6Tf3e1VdTV53o.1489595916793)
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
