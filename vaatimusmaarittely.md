@@ -117,7 +117,7 @@ hän itse pystyy seruaamaan arviointiaan
 
 ## Palvelu MockUp-prototyyppi
 
-![](http://imgur.com/a/gM0IL)
+![](http://i.imgur.com/PdA0iFu.png)
 [Mockup](https://www.fluidui.com/editor/live/preview/p_aO9fZuLlNUewJQB6A4U6Tf3e1VdTV53o.1489595916793)
 
 
