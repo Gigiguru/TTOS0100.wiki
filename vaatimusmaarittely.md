@@ -120,8 +120,8 @@
 | Ominaisuus | Prioriteetti | Muuta |
 | :-: | :-: | :-: |
 | [Ominaisuus 1](Arviointiprosessi)|
-| [Ominaisuus 2](Nopea/helppo käyttö) |
-| [Ominaisuus 3]( Yhteydenpito )|
+| [Ominaisuus 2](Nopea/helppokäyttö) |
+| [Ominaisuus 3](Yhteydenpito )|
 
 
 # Testauksen vaatimukset (Testing requirements)
