@@ -117,11 +117,11 @@
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
-| Ominaisuus | Prioriteetti | Muuta |
-| :-: | :-: | :-: |
-| [Ominaisuus 1](Arviointiprosessi)|
-| [Ominaisuus 2](Nopea/helppokäyttö) |
-| [Ominaisuus 3](Yhteydenpito )|
+| Ominaisuus | Prioriteetti | 
+| :-: | :-: | 
+| [Ominaisuus 1](Arviointiprosessi)| 1 |
+| [Ominaisuus 2](Nopea/helppokäyttö) |2 |
+| [Ominaisuus 3](Yhteydenpito )|3 |
 
 
 # Testauksen vaatimukset (Testing requirements)
