@@ -18,15 +18,24 @@
 * [Lähteet]()
 
 ## Johdatus
-
+Vaatimusmäärittely on laadittu sähköiselle opinnäytetyö arviointiohjelmalle. Ohjelman kohderyhmät ovat Jamkin henkilökunta ja oppilaat.
 ### Palvelukuvaus
-
+-Palvelulla pyritään nopeuttaan opinnäytetyönarviointia
+-Oppilastietää näyttötyön etenemisen
+-Tarvittaessa Oppilas ja opettaja voivat keskustella ohjelmassa näyttötyönvirheitä tai kehitysehdotuksista
 ### Vaatimusmäärittelytyön tilaaja
-
+Työn tilaajana Karo
 ### Vaatimusmäärittelyn toimittaja
+Toimittaja on Vo Van, JAMK ohjelmisto/kyberturvallisuuden opiskelija
 
 ## Asiakastarina
-
+-Oppilas tekee näyttötyön ja laittaa sen ohjelmaan
+-Opettaja pystyy katsomaan ja arvioimaan näyttötytötä
+-Opettaja lähettää myös työn vertaisopiskelijalle
+-Näyttötyötä korjtataan ja lähetetään tarkastajalle
+-Tarkastaja joko hyväksyy tai ei
+-Hyväksytty näyttötyö lähetään ohjelmmalle ja oppilas saa tiedon siittä
+-Oppilas valmistuu
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
 
@@ -81,15 +90,15 @@
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Helppokäyttöinen | Suorituskyky | ylläpito  | 
-| REQ00x | Yksinkertaisuus | Suorituskyky |ylläpito  | 
+| REQ001 | Helppokäyttöinen | Suorituskyky | ylläpito  | 
+| REQ002 | Yksinkertaisuus | Suorituskyky |ylläpito  | 
 
 ### Luotettavuus?
 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Salattu yhteys | Luotettavuus |ylläpito  | 
+| REQ001 | Salattu yhteys | Luotettavuus |ylläpito  | 
 
 
 
@@ -97,7 +106,7 @@
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Web salaus | Tietoturva | ylläpito | 
+| REQ001 | Web salaus | Tietoturva | ylläpito | 
 
 
 ### Käytettävyys
@@ -105,8 +114,8 @@
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Helppokäyttöinen | Käytettävyys | ylläpito | 
-| REQ00x | Kaikki tarvittavat pääsivulla | Käytettävyys | ylläpito | 
+| REQ001 | Helppokäyttöinen | Käytettävyys | ylläpito | 
+| REQ002 | Kaikki tarvittavat pääsivulla | Käytettävyys | ylläpito | 
 
 
 ## Palvelu MockUp-prototyyppi
