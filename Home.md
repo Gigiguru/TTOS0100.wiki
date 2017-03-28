@@ -13,5 +13,5 @@ Tämä on harjoitustyön etusivu
 ### Tiedot
 
 * K3237 /Gigiguru
-* Versionumero 1.0
+* Versionumero 1.1
 [linkki vaatimusmaarittelyyn](vaatimusmaarittely)
