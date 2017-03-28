@@ -29,9 +29,8 @@
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-## Sidosryhmäkuva (Stakeholder map)
 
-![sidosryhmä](https://i.imgur.com/cdGK9xH.png)
+![sidosryhmä](http://i.imgur.com/zjJCqbV.jpg)
 
 | Profiili | kuka |
 |:-:|:-:|
