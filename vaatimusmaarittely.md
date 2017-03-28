@@ -119,9 +119,9 @@
 
 | Ominaisuus | Prioriteetti | Muuta |
 | :-: | :-: | :-: |
-| [Ominaisuus 1]  Arviointiprosessi|
-| [Ominaisuus 2] Nopea/helppo käyttö |
-| [Ominaisuus 3]  Yhteydenpito|
+| [Ominaisuus 1]  (Arviointiprosessi)|
+| [Ominaisuus 2] (Nopea/helppo käyttö) |
+| [Ominaisuus 3] ( Yhteydenpito )|
 
 
 # Testauksen vaatimukset (Testing requirements)
@@ -130,11 +130,10 @@
 
 | Id | Vaatimuksen kuvaus  | Vastuullinen |
 |:-:|:-:|:-:|
-| REQ00x | Registration  | Ylläpito | 
-| REQ00x | LogIn/LogOut  | Ylläpito  | 
-| REQ00x | FileUpload | Ylläpito  | 
-| REQ00x | contact  |Ylläpito  | 
-| REQ00x |log out  | Ylläpito  | 
+| REQ001 | (Registration ) | Ylläpito | 
+| REQ002 | ( LogIn/LogOut ) | Ylläpito  | 
+| REQ003 | ( FileUpload) | Ylläpito  | 
+| REQ004 | ( contact ) |Ylläpito  | 
 
 
 
