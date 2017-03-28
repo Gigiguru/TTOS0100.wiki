@@ -130,10 +130,10 @@
 
 | Id | Vaatimuksen kuvaus  | Vastuullinen |
 |:-:|:-:|:-:|
-| REQ001 | (Registration ) | Ylläpito | 
-| REQ002 | ( LogIn/LogOut ) | Ylläpito  | 
-| REQ003 | ( FileUpload) | Ylläpito  | 
-| REQ004 | ( contact ) |Ylläpito  | 
+| REQ001 | [Registration](Registration ) | Ylläpito | 
+| REQ002 | [LogIn/LogOut]( LogIn/LogOut ) | Ylläpito  | 
+| REQ003 | [FileUpload]( FileUpload) | Ylläpito  | 
+| REQ004 | [Contact]( contact ) |Ylläpito  | 
 
 
 
