@@ -45,15 +45,6 @@
 ![Asiakas](http://i.imgur.com/5JCzsGP.png)
 
 
-## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| GENREQ001 | Toimii kaikilla Web selaimilla| Toiminnalllinen | Ylläpito| 
-| GENREQ002 | Yksinkertaisuus/helppokäyttöinen | Toiminnalllinen  | Ylläpito | 
-| GENREQ003 | Tietoturvallinen | Mikä osa-alue |Toiminnalllinen  | Ylläpito | 
-| GENREQ004 | Palvelun Status helppo seurata| Toiminnalllinen  | Ylläpito | 
-| GENREQ005 | Palaute Boksi | Toiminnalllinen  |Ylläpito | 
 
 
 
