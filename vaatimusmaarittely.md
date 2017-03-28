@@ -129,7 +129,7 @@
 ### Testattavuus
 
 | Id | Vaatimuksen kuvaus  | Vastuullinen |
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|:-:|
 | REQ00x | Registration  | Ylläpito | 
 | REQ00x | LogIn/LogOut  | Ylläpito  | 
 | REQ00x | FileUpload | Ylläpito  | 
