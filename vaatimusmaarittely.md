@@ -62,6 +62,10 @@
 
 ![](http://i.imgur.com/Ws6CSMV.jpg)
 
+## TouchPoint
+
+
+![](http://i.imgur.com/4gRkZRX.png)
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
