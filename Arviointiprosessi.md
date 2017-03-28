@@ -1,7 +1,7 @@
 # Ominaisuus Arviointiprosessi
 
-* Ominaisuuden vastuuhenkilö: Marko Polo
-* Status (Ehdotus/Hyväksytty/Hylätty)
+* Ominaisuuden vastuuhenkilö: Ylläpito
+* Status Hyväksytty
 
 ### Kuvaus
 
@@ -34,9 +34,9 @@ arvioija antaa näyttötyölle Läpi,korjaa tai odottaa tarkistutta
 
 
 ### Ominaisuuuteen liittyävät testitapaukset
-T1 UFileUpload
-T2 Statuksen toimivuus
-T3 "Chat"
+T1 UFileUpload</br>
+T2 Statuksen toimivuus</br>
+T3 "Chat" </br>
 
 
 ###  Aikataulu
