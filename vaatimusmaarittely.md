@@ -29,13 +29,13 @@ Työn tilaajana Karo
 Toimittaja on Vo Van, JAMK ohjelmisto/kyberturvallisuuden opiskelija
 
 ## Asiakastarina
--Oppilas tekee näyttötyön ja laittaa sen ohjelmaan
--Opettaja pystyy katsomaan ja arvioimaan näyttötytötä
--Opettaja lähettää myös työn vertaisopiskelijalle
--Näyttötyötä korjtataan ja lähetetään tarkastajalle
--Tarkastaja joko hyväksyy tai ei
--Hyväksytty näyttötyö lähetään ohjelmmalle ja oppilas saa tiedon siittä
--Oppilas valmistuu
+-Oppilas tekee näyttötyön ja laittaa sen ohjelmaan <br>
+-Opettaja pystyy katsomaan ja arvioimaan näyttötytötä<br>
+-Opettaja lähettää myös työn vertaisopiskelijalle<br>
+-Näyttötyötä korjtataan ja lähetetään tarkastajalle<br>
+-Tarkastaja joko hyväksyy tai ei<br>
+-Hyväksytty näyttötyö lähetään ohjelmmalle ja oppilas saa tiedon siittä<br>
+-Oppilas valmistuu<br>
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
 
