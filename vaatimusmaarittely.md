@@ -39,6 +39,8 @@
 | [Teemo](profiili2) | Opiskelija | 
 | [Obbe](profiili3) | Opettaja | 
 | [Takku](profiili4) | Tarkastaja | 
+| [Sepi](profiili5) | Palvelun ylläpitäjä| 
+| [Jorma](profiili6) | Palvelun ylläpitäjä| 
 ## Asiakaspolku (Customer Journey)
 
 ![Asiakas](http://i.imgur.com/5JCzsGP.png)
