@@ -34,9 +34,9 @@ arvioija antaa näyttötyölle Läpi,korjaa tai odottaa tarkistutta
 
 
 ### Ominaisuuuteen liittyävät testitapaukset
-T1 UFileUpload</br>
-T2 Statuksen toimivuus</br>
-T3 "Chat" </br>
+T1 UFileUpload<br>
+T2 Statuksen toimivuus<br>
+T3 "Chat" <br>
 
 
 ###  Aikataulu
