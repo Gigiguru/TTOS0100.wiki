@@ -81,15 +81,15 @@
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Helppokäyttöinen | Suorituskyky | Kuka vastaa | 
-| REQ00x | Yksinkertaisuus | Suorituskyky | Kuka vastaa | 
+| REQ00x | Helppokäyttöinen | Suorituskyky | ylläpito  | 
+| REQ00x | Yksinkertaisuus | Suorituskyky |ylläpito  | 
 
 ### Luotettavuus?
 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Salattu yhteys | Luotettavuus | Kuka vastaa | 
+| REQ00x | Salattu yhteys | Luotettavuus |ylläpito  | 
 
 
 
@@ -97,7 +97,7 @@
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Web salaus | Tietoturva | Kuka vastaa | 
+| REQ00x | Web salaus | Tietoturva | ylläpito | 
 
 
 ### Käytettävyys
@@ -105,8 +105,8 @@
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Helppokäyttöinen | Käytettävyys | Kuka vastaa | 
-| REQ00x | Kaikki tarvittavat pääsivulla | Käytettävyys | Kuka vastaa | 
+| REQ00x | Helppokäyttöinen | Käytettävyys | ylläpito | 
+| REQ00x | Kaikki tarvittavat pääsivulla | Käytettävyys | ylläpito | 
 
 
 ## Palvelu MockUp-prototyyppi
