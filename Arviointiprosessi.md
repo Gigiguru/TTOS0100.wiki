@@ -20,7 +20,7 @@ arvioija antaa näyttötyölle Läpi,korjaa tai odottaa tarkistutta
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
-![](http://i.imgur.com/jjTSrmI.pngt)
+![](http://i.imgur.com/oukIeYB.png)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
